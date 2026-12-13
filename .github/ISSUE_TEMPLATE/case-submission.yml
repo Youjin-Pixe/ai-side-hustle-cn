@@ -1,0 +1,93 @@
+name: 公开案例征集
+description: 提交一条有公开原始出处、可核实的案例
+title: "[案例] 平台-主题-年份"
+labels: ["case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢贡献。案例库只收录**可公开访问、能定位原文**的资料。
+
+        提交前请先读 [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) 的“新增公开案例”一节。
+        本仓库不收录收益截图、营销软文、无原始链接的转载，也不把机构案例写成个人副业成效。
+
+  - type: input
+    id: source_url
+    attributes:
+      label: 原始来源 URL
+      description: 指向原始页面的完整链接，不是搜索结果页或转载页
+      placeholder: https://example.com/original-article
+    validations:
+      required: true
+
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: 来源类型
+      options:
+        - 平台官方公告或规则
+        - 政府或机构公开资料
+        - 权威媒体报道
+        - 当事人原始发布
+    validations:
+      required: true
+
+  - type: input
+    id: event_date
+    attributes:
+      label: 事件时间
+      description: 原文明确披露的日期；只披露年月就写年月并注明精确日期需人工复核
+      placeholder: 2026-03-15
+    validations:
+      required: true
+
+  - type: input
+    id: platform
+    attributes:
+      label: 实际发生的平台
+    validations:
+      required: true
+
+  - type: textarea
+    id: method
+    attributes:
+      label: 做法
+      description: 只写来源明确描述的步骤；区分 AI 辅助环节与人工完成环节；不补写原文没有的操作细节
+    validations:
+      required: true
+
+  - type: textarea
+    id: result
+    attributes:
+      label: 结果（原文表述）
+      description: 引用或紧贴近似转述原文披露的结果，保留适用范围与限制。原文未披露收入、订单或流量时，明确写“原文未披露收益数据”
+    validations:
+      required: true
+
+  - type: textarea
+    id: ai_usage
+    attributes:
+      label: AI 应用情况
+      description: 原文是否披露了 AI 的使用环节？未披露就写“原文未披露 AI 应用”，不要把普通案例改称 AI 案例
+    validations:
+      required: true
+
+  - type: textarea
+    id: limits
+    attributes:
+      label: 局限与复核
+      description: 样本单一、时间背景、平台规则变化、原文未披露的信息；来源失效或身份无法交叉核验时说明
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我已打开来源页面，确认上述内容与原文一致，没有推算或夸大结果
+          required: true
+        - label: 我确认该案例不包含刷单刷量、虚假宣传、侵权搬运或诱导交易的内容
+          required: true
+        - label: 我确认提交内容不含可识别个人或客户的敏感信息
+          required: true

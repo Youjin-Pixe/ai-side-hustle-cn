@@ -1,0 +1,56 @@
+name: 来源或规则失效
+description: 报告平台规则、工具费率、免费额度或来源链接已经变化
+title: "[核实] 平台或工具-字段名称"
+labels: ["source-update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        用于报告已经过期的来源、价格或规则。仓库内的每个数字都应能追溯到官方页面和核实日期。
+
+  - type: input
+    id: file_path
+    attributes:
+      label: 受影响的仓库文件
+      description: 例如 playbooks/douyin/PLAYBOOK.md 或 tools/TOOLS.md
+    validations:
+      required: true
+
+  - type: input
+    id: current_value
+    attributes:
+      label: 仓库当前写的内容
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: 官方来源 URL
+      description: 支持新说法的官方页面；媒体转述请另附官方原文
+    validations:
+      required: true
+
+  - type: textarea
+    id: new_value
+    attributes:
+      label: 建议改为的内容
+      description: 写清具体字段、金额、计费单位、生效日期
+    validations:
+      required: true
+
+  - type: input
+    id: verified_date
+    attributes:
+      label: 核实日期
+      description: 格式 YYYY-MM-DD
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我已打开官方页面核对，不是依据搜索摘要或第三方教程
+          required: true

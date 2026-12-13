@@ -1,10 +1,10 @@
 # ai-side-hustle-cn
 
-[![Awesome](https://img.shields.io/badge/Awesome-%E4%B8%AD%E5%9B%BD%E5%B9%B3%E5%8F%B0%E5%AE%9E%E6%93%8D-FC60A8)](README.md)
+[![Awesome](https://img.shields.io/badge/Awesome-%E4%B8%AD%E5%9B%BD%E5%B9%B3%E5%8F%B0%E5%AE%9E%E6%93%8D-FC60A8)](#playbooks)
 [![Playbooks Count](https://img.shields.io/badge/Playbooks-16-2E9E7B)](playbooks/)
 [![Last Update](https://img.shields.io/badge/Last%20Update-2026--12--13-blue)](SKELETON.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![中文](https://img.shields.io/badge/Language-%E4%B8%AD%E6%96%87-red)](README.md)
+[![中文](https://img.shields.io/badge/Language-%E4%B8%AD%E6%96%87-red)](CONTRIBUTING.md)
 
 > 国内能真正落地的 AI 副业手册——闲鱼、小红书、抖音、淘宝、知识付费，每条链路给工具、步骤、成本和真实边界。不晒收益、不卖课、不画饼。
 
@@ -53,10 +53,13 @@
 6. **运行仓库检查**：
 
 ```bash
-node scripts/check.js
+node scripts/check.js          # 结构、五要素、来源、工具表、案例字段
+node scripts/check-links.js    # 外部链接可达性巡检，不改变退出码
 ```
 
-脚本检查结构、五要素、来源 URL 与日期、工具 JSON、案例字段、GIF 头、相对链接和占位残留。动态规则、外部链接和“需人工复核”项仍需人工打开页面确认。
+`check.js` 还会检查来源清单与正文是否一致、来源数量下限、工具表交叉引用和核实日期新鲜度（默认 90 天，超期只提示不阻断）。加 `--strict` 可让 `check-links.js` 在有失败项时返回非零退出码。动态规则、外部链接和“需人工复核”项仍需人工打开页面确认。
+
+7. **从起步物料开始**：每篇 playbook 目录里的 `STARTER.md` 是可复制的空白表格，先填事实表再让 AI 处理，比直接让 AI 自由发挥可靠。
 
 ## Playbooks
 
@@ -95,9 +98,26 @@ node scripts/check.js
 
 公开案例与证据限制：
 
+- 案例库目前 3 条，都不是「个人用这套方法赚到了钱」——这类案例无法核实，按仓库规则不收录。
+- 缺口靠社区补充：发现可核实的公开案例，请用 [案例征集 Issue 模板](https://github.com/Youjin-Pixe/ai-side-hustle-cn/issues/new?template=case-submission.yml) 提交，举证要求写在模板里。
+- 来源或费率已经变化时，用 [来源失效 Issue 模板](https://github.com/Youjin-Pixe/ai-side-hustle-cn/issues/new?template=source-update.yml) 报告。
+
+现有案例：
+
 - [人民日报创作大脑 AI+：机构内容生产流程案例](cases/official-ai-creation-cases/CASE.md)——定性“提速增效”，无个人收益或量化对照。
 - [知乎 2023 年滥用 AIGC 治理公告](cases/zhihu-aigc-governance-2023/CASE.md)——说明 AI 声明不是低质内容的免责证明。
 - [旁门左道 PPT 服务号：小鹅通公开客户案例](cases/pangmen-ppt-xiaoe/CASE.md)——产品交付结构参照；原文未披露 AI 应用，不能当作 AI 成效证据。
+
+### 本仓库不收录的方向
+
+骨架第二批清单列过「闲鱼虚拟商品」，最终没有收录，原因如下：
+
+- **闲鱼虚拟商品**：卡券、激活码、账号、课程资源等虚拟标的缺少可核验的实物状态，退款与交付争议高；账号类交易常触及平台禁限售与实名转让限制；数字资源还叠加版权风险。本仓库只保留自有真实闲置的图文整理链路。
+- **无货源搬运、店群铺货、批量矩阵号**：依赖复制他人商品或内容，平台规则与版权风险都高。
+- **代考、代写违规作业、伪造学历与履历**：直接违反平台规则或法律法规。
+- **需要付费课程或私域引流才能使用的“进阶方法”**：本仓库保持公开、免费、可自查。
+
+上述方向如果未来出现合规且可核实的做法，可以按 [CONTRIBUTING.md](CONTRIBUTING.md) 的五要素和来源要求提交评估。
 
 ## Tooling
 

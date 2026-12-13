@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 新增或修订 playbook 的步骤
+    url: https://github.com/Youjin-Pixe/ai-side-hustle-cn/blob/main/CONTRIBUTING.md
+    about: 先读贡献指南，确认五要素、来源等级和 PR 检查项后再提交
+  - name: 平台规则原文入口
+    url: https://github.com/Youjin-Pixe/ai-side-hustle-cn/blob/main/DISCLAIMER.md
+    about: 使用任何链路前，先读收益不承诺与合规声明

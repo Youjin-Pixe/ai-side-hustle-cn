@@ -1,0 +1,19 @@
+# 统一文本换行，避免 Windows 检出时把 LF 改成 CRLF。
+* text=auto eol=lf
+
+# 二进制资源不做换行转换。
+*.gif binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+
+# 脚本与数据必须保持 LF。
+*.js text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Markdown 用 LF，避免行尾差异污染 diff。
+*.md text eol=lf

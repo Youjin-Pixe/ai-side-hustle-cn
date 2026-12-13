@@ -12,6 +12,7 @@ sources:
   - "https://helpcenter.xiaoe-tech.com/#/index"
   - "https://ai.wps.cn/"
   - "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+  - "https://www.gov.cn/zhengce/zhengceku/202503/content_7014286.htm"
   - "https://www.cac.gov.cn/2025-03/14/c_1743654685896173.htm"
 ---
 
@@ -20,6 +21,8 @@ sources:
 ## 一句话说明
 
 把讲师已有、可验证且有权使用的知识材料整理成小课大纲、讲义、练习与答疑库，AI 负责结构建议和文字校对，讲师负责专业判断、案例授权与最终授课；以小鹅通为交付工具示例，适合已有真实专业积累并能承担售后的人。起点是可交付的知识产品，而不是先包装“赚钱课”再寻找内容。
+
+配套空白工作表见 [STARTER.md](STARTER.md)：先复制事实表逐格填写，再按其中的提示词模板交给 AI，最后逐项完成发布或交付前检查清单。
 
 ## 需要的工具
 
@@ -75,3 +78,4 @@ sources:
 6. **文档工具**：WPS AI 官网，<https://ai.wps.cn/>；页面列出 AI 写作、阅读、数据和 PPT 等功能，并提示网页版仅开放基础功能。核实日期：2026-12-13。
 7. **API 价格**：DeepSeek《模型 & 价格》，<https://api-docs.deepseek.com/zh-cn/quick_start/pricing/>。核实日期：2026-12-13。
 8. **AI 标识**：中国政府网《人工智能生成合成内容标识办法》，<https://www.gov.cn/zhengce/zhengceku/202503/content_7014286.htm>；2025-09-01 施行。核实日期：2026-12-13。
+9. **AI 标识解读**：国家互联网信息办公室《〈人工智能生成合成内容标识办法〉答记者问》，<https://www.cac.gov.cn/2025-03/14/c_1743654685896173.htm>；用于解释标识背景与责任分工，不替代正式办法文本。核实日期：2026-12-13。

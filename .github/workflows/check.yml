@@ -1,0 +1,32 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 运行仓库校验
+        run: node scripts/check.js
+
+      - name: 检查换行规范
+        run: |
+          bad=$(git ls-files --eol | grep -E 'w/(mixed|crlf)' || true)
+          if [ -n "$bad" ]; then
+            echo "以下文件工作区换行不是 LF："
+            echo "$bad"
+            exit 1
+          fi
+          echo "换行规范检查通过"

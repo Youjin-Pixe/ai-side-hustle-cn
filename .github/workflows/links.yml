@@ -1,0 +1,67 @@
+name: links
+
+on:
+  schedule:
+    # 每周一 03:17 UTC（北京时间 11:17）巡检来源链接。
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 探测文档中的外部链接
+        id: probe
+        run: node scripts/check-links.js --report link-report.json --summary link-summary.txt
+
+      - name: 上传探测报告
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: |
+            link-report.json
+            link-summary.txt
+          retention-days: 30
+
+      - name: 发现失效链接时创建或更新 Issue
+        if: steps.probe.outputs.failed != '0'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs');
+            const title = '来源链接巡检发现待复核项';
+            const summary = fs.readFileSync('link-summary.txt', 'utf8');
+            const { data: open } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              per_page: 100,
+            });
+            const existing = open.find((issue) => issue.title === title);
+            if (existing) {
+              await github.rest.issues.update({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: existing.number,
+                body: summary,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                body: summary,
+              });
+            }
