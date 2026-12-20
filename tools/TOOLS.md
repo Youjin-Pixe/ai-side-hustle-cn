@@ -16,6 +16,7 @@
 | 百度通用文本翻译 API | 翻译初稿、术语候选 | 标准/高级/尊享版分层，完整超额价格需人工复核 | 官方称完成身份认证后最高每月 200 万免费字符量；版本和条件需人工复核 | 专有 API；原文保密与术语库权利按合同处理 | [产品](https://fanyi-api.baidu.com/product/11) / [定价](https://fanyi-api.baidu.com/product/112) |
 | 小鹅通 | 课程与知识产品交付 | AI 基础版 6800 元/年、专业版 12800 元/年、旗舰版 25800 元/年；下单及增值费用需人工复核 | 注册试用 7 天；付费版每年分别赠 400/800/2000 AI 点 | 专有 SaaS；商家承担资质、内容、隐私与售后责任 | [定价](https://www.xiaoe-tech.com/server_price) |
 | 飞书 | 需求、审校和交付留痕 | 当前版本价格需人工复核 | 免费版与 AI 权益需人工复核 | 专有协作服务；组织数据和第三方应用按协议配置 | [版本对比](https://www.feishu.cn/pricing) |
+| Ace Data Cloud Studio | 参考图出稿、品牌客户试用 | 按用量积分，当前单价需人工复核 | 权益按账号及模型核对 | 专有托管服务，素材与输出授权分别复核 | [价格与权益](https://docs.acedata.cloud/zh-Hans/pricing/overview) |
 
 ## DeepSeek 峰谷时段与完整口径
 

@@ -63,7 +63,7 @@ node scripts/check-links.js    # 外部链接可达性巡检，不改变退出�
 
 ## Playbooks
 
-共 **16 条正式链路**。每条都包含工具、步骤、成本、风险和来源；`_TEMPLATE` 是写作模板，不计入平台数。
+共 **17 条正式链路**。每条都包含工具、步骤、成本、风险和来源；`_TEMPLATE` 是写作模板，不计入平台数。
 
 ### 内容变现
 
@@ -91,6 +91,8 @@ node scripts/check-links.js    # 外部链接可达性巡检，不改变退出�
 - **PPT 定制** — [AI 辅助大纲、原创版式与授权素材交付](playbooks/ppt-design/PLAYBOOK.md)：保留源文件与授权记录，避免模板侵权和虚假数据。
 - **简历优化** — [AI 辅助真实经历表达与结构校对](playbooks/resume-optimization/PLAYBOOK.md)：不伪造履历、不保证录用，敏感信息先脱敏。
 - **短视频脚本** — [AI 辅助事实表、分镜与口播稿](playbooks/short-video-script/PLAYBOOK.md)：客户终审、素材授权、功效证据与 AI 标识同步检查。
+
+- **AI 门店海报单件交付** — [从授权商品照到首份可印成品](playbooks/brand-studio-poster/PLAYBOOK.md)：把客户试用、人工验收和真实订单分开记录。
 
 ### 工具与代运营
 

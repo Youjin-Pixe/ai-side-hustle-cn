@@ -132,6 +132,25 @@
       "license": "专有协作服务；组织数据、第三方应用与 AI 功能按相应协议和管理员配置使用",
       "verified_date": "2026-12-13",
       "sources": ["https://www.feishu.cn/pricing"]
+    },
+    {
+      "id": "acedatacloud-studio",
+      "name": "Ace Data Cloud Studio",
+      "category": "图像生成和品牌工作台",
+      "purpose": "以参考图起草海报，配置品牌入口并在符合条件时发放小额体验卡",
+      "pricing": "按服务消耗积分，套餐换算和模型单价需人工复核",
+      "free_quota": "测试所需可用额度视账号与服务而定，开户赠送额度不能转赠",
+      "official_url": "https://studio.acedata.cloud/",
+      "pricing_url": "https://docs.acedata.cloud/zh-Hans/pricing/overview",
+      "license": "专有托管服务；按条款核对输入图和生成内容的权利",
+      "verified_date": "2026-12-20",
+      "sources": [
+        "https://docs.acedata.cloud/zh-Hans/pricing/overview",
+        "https://docs.acedata.cloud/zh-Hans/resources/terms",
+        "https://docs.acedata.cloud/zh-Hans/resources/privacy",
+        "https://platform.acedata.cloud/documents/earning-whitelabel-studio",
+        "https://platform.acedata.cloud/console/gift-cards"
+      ]
     }
   ]
 }
